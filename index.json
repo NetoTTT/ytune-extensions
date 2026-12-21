@@ -15,7 +15,7 @@
       "platforms": [
         "windows"
       ],
-      "min_ytune": "0.3.0",
+      "min_ytune": "0.2.9",
       "package": {
         "url": "https://github.com/NetoTTT/ytune-extensions/releases/download/ubol-2026.1218.1630/uBOLite_2026.1218.1630.chromium.zip",
         "sha256": "2d2e82a714af645f79a7701dc145f4a0bbf75f966df007bc3830b123f62b14c7",
