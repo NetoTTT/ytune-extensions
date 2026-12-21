@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "updated": "2026-12-21",
+  "extensions": [
+    {
+      "id": "ubol",
+      "name": "uBlock Origin Lite",
+      "description": "Lightweight, permission-respecting content blocker (Manifest V3). Blocks ads, trackers and annoyances using declarative rulesets.",
+      "description_pt": "Bloqueador de conteúdo leve (Manifest V3). Bloqueia anúncios, rastreadores e incômodos usando regras declarativas.",
+      "author": "Raymond Hill (gorhill)",
+      "license": "GPL-3.0",
+      "homepage": "https://github.com/uBlockOrigin/uBOL-home",
+      "source": "https://github.com/gorhill/uBlock/tree/master/platform/mv3",
+      "version": "2026.1218.1630",
+      "platforms": [
+        "windows"
+      ],
+      "min_ytune": "0.3.0",
+      "package": {
+        "url": "https://github.com/NetoTTT/ytune-extensions/releases/download/ubol-2026.1218.1630/uBOLite_2026.1218.1630.chromium.zip",
+        "sha256": "2d2e82a714af645f79a7701dc145f4a0bbf75f966df007bc3830b123f62b14c7",
+        "size": 9421172
+      },
+      "permissions": [
+        "activeTab",
+        "alarms",
+        "declarativeNetRequest",
+        "offscreen",
+        "scripting",
+        "storage",
+        "unlimitedStorage",
+        "userScripts"
+      ],
+      "host_permissions": [
+        "<all_urls>"
+      ],
+      "validated": {
+        "ytune": "lite-0.2.9-ext-m0",
+        "date": "2026-12-21",
+        "notes": "No ads in alpha test on Windows (WebView2)."
+      },
+      "pending_validation": false
+    }
+  ]
+}

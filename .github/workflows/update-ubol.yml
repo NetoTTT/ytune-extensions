@@ -1,0 +1,45 @@
+name: Update uBlock Origin Lite
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch latest uBOL and publish release
+        id: update
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: bash scripts/update-ubol.sh
+      - name: Open PR if index.json changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.update.outputs.version }}
+        run: |
+          if git diff --quiet -- index.json; then
+            echo "index.json unchanged"; exit 0
+          fi
+          BRANCH="update/ubol-$VERSION"
+          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            echo "Branch $BRANCH already exists; skipping"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add index.json
+          git commit -m "ubol: update to $VERSION (pending validation)"
+          git push origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" \
+            --title "uBlock Origin Lite $VERSION (pending validation)" \
+            --body "Automated update of the \`ubol\` entry to upstream $VERSION. Release: https://github.com/${{ github.repository }}/releases/tag/ubol-$VERSION
+
+          Before merging: test in YTune, then update \`validated\` and set \`pending_validation\` to false."
