@@ -20,6 +20,8 @@ Schema (version `1`):
 | `author`, `license`, `homepage`, `source` | Credits and where to get the source |
 | `version` | Upstream version |
 | `platforms`, `min_ytune` | Where it is offered |
+| `min_ytune_by_platform` | Optional per-OS minimum (e.g. `{"linux": "0.3.1"}`); wins over `min_ytune` for that OS, older apps ignore it |
+| `tiers` | Optional per-OS tier: `native` (full extension runtime, Windows) or `declarative` (Linux: the package's network rules, scriptlets and CSS only) |
 | `package` | `url`, `sha256`, `size` (bytes) of the zip |
 | `permissions`, `host_permissions` | Copied from the extension manifest, shown to the user |
 | `validated` | YTune build, date and notes of the last manual validation |

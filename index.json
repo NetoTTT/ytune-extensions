@@ -13,9 +13,17 @@
       "source": "https://github.com/gorhill/uBlock/tree/master/platform/mv3",
       "version": "2026.1218.1630",
       "platforms": [
-        "windows"
+        "windows",
+        "linux"
       ],
       "min_ytune": "0.3.0",
+      "min_ytune_by_platform": {
+        "linux": "0.3.1"
+      },
+      "tiers": {
+        "windows": "native",
+        "linux": "declarative"
+      },
       "package": {
         "url": "https://github.com/NetoTTT/ytune-extensions/releases/download/ubol-2026.1218.1630/uBOLite_2026.1218.1630.chromium.zip",
         "sha256": "2d2e82a714af645f79a7701dc145f4a0bbf75f966df007bc3830b123f62b14c7",
@@ -37,7 +45,7 @@
       "validated": {
         "ytune": "lite-0.2.9-ext-m0",
         "date": "2026-12-21",
-        "notes": "No ads in alpha test on Windows (WebView2)."
+        "notes": "No ads in alpha test on Windows (WebView2). Linux declarative tier (WebKitGTK content rules + scriptlets + CSS): 0 ads in 10 tracks on Linux Mint, playback OK (ytune 0.3.1 candidate)."
       },
       "pending_validation": false
     }
