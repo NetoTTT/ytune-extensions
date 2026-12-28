@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "extensions": [
     {
       "id": "ubol",
@@ -11,7 +11,7 @@
       "license": "GPL-3.0",
       "homepage": "https://github.com/uBlockOrigin/uBOL-home",
       "source": "https://github.com/gorhill/uBlock/tree/master/platform/mv3",
-      "version": "2026.1218.1630",
+      "version": "2026.1223.54",
       "platforms": [
         "windows",
         "linux"
@@ -25,9 +25,9 @@
         "linux": "declarative"
       },
       "package": {
-        "url": "https://github.com/NetoTTT/ytune-extensions/releases/download/ubol-2026.1218.1630/uBOLite_2026.1218.1630.chromium.zip",
-        "sha256": "2d2e82a714af645f79a7701dc145f4a0bbf75f966df007bc3830b123f62b14c7",
-        "size": 9421172
+        "url": "https://github.com/NetoTTT/ytune-extensions/releases/download/ubol-2026.1223.54/uBOLite_2026.1223.54.chromium.zip",
+        "sha256": "23786d6edc047dbb0705bfa23b1abaea564e0569baa8868599f858c35450ebb5",
+        "size": 9424973
       },
       "permissions": [
         "activeTab",
@@ -47,7 +47,7 @@
         "date": "2026-12-21",
         "notes": "No ads in alpha test on Windows (WebView2). Linux declarative tier (WebKitGTK content rules + scriptlets + CSS): 0 ads in 10 tracks on Linux Mint, playback OK (ytune 0.3.1 candidate)."
       },
-      "pending_validation": false
+      "pending_validation": true
     }
   ]
 }
